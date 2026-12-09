@@ -100,6 +100,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Gitee Agentic Access](https://apis.io/agentic-access/gitee/gitee-agentic-access/)
 
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Branch](https://apis.io/schemas/gitee/gitee-branch/)
+- [Gist](https://apis.io/schemas/gitee/gitee-gist/)
+- [Issue](https://apis.io/schemas/gitee/gitee-issue/)
+- [Organization](https://apis.io/schemas/gitee/gitee-organization/)
+- [PullRequest](https://apis.io/schemas/gitee/gitee-pull-request/)
+- [Repository](https://apis.io/schemas/gitee/gitee-repository/)
+- [RepositoryInput](https://apis.io/schemas/gitee/gitee-repository-input/)
+- [SshKey](https://apis.io/schemas/gitee/gitee-ssh-key/)
+- [SshKeyInput](https://apis.io/schemas/gitee/gitee-ssh-key-input/)
+- [User](https://apis.io/schemas/gitee/gitee-user/)
+- [Webhook](https://apis.io/schemas/gitee/gitee-webhook/)
+- [WebhookInput](https://apis.io/schemas/gitee/gitee-webhook-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gitee Context](https://apis.io/jsonld/gitee/gitee-context/)
+
 #### Collections (10)
 
 Postman and Open Collection request collections.
@@ -115,12 +138,38 @@ Postman and Open Collection request collections.
 - [Gitee Open API v5 (core subset) Enterprises Users API](https://apis.io/collections/gitee/open-gitee-users-api/)
 - [Gitee Open API v5 (core subset) Enterprises Webhooks API](https://apis.io/collections/gitee/open-gitee-webhooks-api/)
 
+#### Overlays (9)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Gitee Enterprises Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-enterprises-api-phrasing-overlay/)
+- [Gitee Gists Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-gists-api-phrasing-overlay/)
+- [Gitee Issues Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-issues-api-phrasing-overlay/)
+- [Gitee Organizations Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-organizations-api-phrasing-overlay/)
+- [Gitee Pull Requests Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-pull-requests-api-phrasing-overlay/)
+- [Gitee Repositories Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-repositories-api-phrasing-overlay/)
+- [Gitee Search Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-search-api-phrasing-overlay/)
+- [Gitee Users Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-users-api-phrasing-overlay/)
+- [Gitee Webhooks Api Phrasing Overlay](https://apis.io/overlays/gitee/gitee-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gitee API Rules](https://apis.io/rules/gitee/gitee-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Gitee Authentication](https://apis.io/security/gitee/gitee-authentication/)
 - [Gitee Domain Security](https://apis.io/security/gitee/gitee-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Gitee Scopes](https://apis.io/scopes/gitee/gitee-scopes/)
 
 #### Plans and pricing (1)
 
@@ -146,23 +195,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://gitee.com)
 - [Documentation](https://gitee.com/api/v5/swagger)
+- [Getting started](https://help.gitee.com/enterprise/quickstart/%E4%B8%AA%E4%BA%BA%E8%B4%A6%E5%8F%B7%E5%8D%87%E7%BA%A7%E4%B8%BA%E4%BC%81%E4%B8%9A%E8%B4%A6%E6%88%B7)
 - [Sign up](https://gitee.com/signup)
+- [Support](https://help.gitee.com/)
 - [Blog](https://gitee.com/blog/)
+- [Terms of service](https://gitee.com/terms)
 
 ## API Evangelist rating
 
-**Kin Score 26.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 27.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 44.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 48.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 14.5 |
+| Access clarity | 11.7 |
 
-**Agent readiness 29.2** — agent-ready
+**Agent readiness 33.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,7 +224,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -187,8 +239,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gitee/](https://apis.io/providers/gitee/).
 
